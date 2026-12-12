@@ -109,10 +109,28 @@ h3,.cv-row h3,.research-entry h3,.education-list h3{font:600 17px/1.4 var(--sans
 }
 @media screen and (max-width:365px){.header{padding:8px 12px}.wrap{padding-left:14px;padding-right:14px}.home .academic-profile{grid-template-columns:minmax(0,1fr) 104px;gap:10px}.home .academic-profile h1{font-size:24px}.home .profile-links{gap:9px}.home .position{font-size:13px}.mapbar{padding:6px}.mapbtn{padding:6px 8px}.journey-wrap{padding-left:10px;padding-right:10px}}
 @media print{.mobile-menu{display:none!important}.contact-details{color:#222}.contact-details a{color:#222}}
+
+/* v8 — larger, uncropped graduation portrait */
+.home .academic-profile{grid-template-columns:minmax(0,1fr) minmax(0,320px);column-gap:38px;row-gap:20px;align-items:start;align-content:start}
+.home .academic-profile>div:first-child{grid-column:1;grid-row:1;align-self:end}
+.home .academic-profile .portrait{grid-column:2;grid-row:1 / span 2;width:100%;max-width:320px;margin:0;align-self:start}
+.home .academic-profile .portrait img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+.home .academic-profile .contact-details{grid-column:1;grid-row:2;align-self:start;margin:0}
+@media screen and (max-width:760px){
+ .home .academic-profile{grid-template-columns:minmax(0,1fr) minmax(0,38%);column-gap:20px;row-gap:14px}
+ .home .academic-profile>div:first-child{align-self:start}
+}
+@media screen and (max-width:480px){
+ .home .academic-profile{grid-template-columns:minmax(0,1fr);gap:16px}
+ .home .academic-profile>div:first-child{grid-column:1;grid-row:1}
+ .home .academic-profile .contact-details{grid-column:1;grid-row:2}
+ .home .academic-profile .portrait{grid-column:1;grid-row:3;width:min(100%,260px);max-width:260px;justify-self:start}
+}
+
 </style></head><body><a class="skip" href="#content">Skip to content</a><header class="header"><a class="brand" href="index.html"><span>Sushant Fotedar</span></a><button aria-controls="mainNav" aria-expanded="false" class="mobile-menu" id="mobileMenu" type="button">Menu ☰</button><nav aria-label="Main navigation" id="mainNav"><a aria-current="page" href="index.html">Home</a><a href="teaching.html">Teaching</a><a href="cv.html">CV</a><a href="journey.html">My Journey</a><a href="gallery.html">Gallery</a></nav><button aria-label="Toggle colour theme" class="icon-btn" id="theme" title="Toggle colour theme">◐</button></header><main class="wrap home" id="content">
 <section aria-labelledby="name" class="academic-profile">
 <div><h1 id="name">Sushant Fotedar</h1><p class="position">PhD Researcher in Economics<br/>Graduate Teaching Assistant<br/>University of Leicester</p><div class="profile-links"><a href="cv.html">CV</a><a href="#research">Research</a><a href="teaching.html">Teaching</a></div></div>
-<figure class="portrait"><img alt="Sushant Fotedar outdoors in a mountain valley" fetchpriority="high" height="768" src="profile.jpg" width="1024"/></figure>
+<figure class="portrait"><img alt="Sushant Fotedar in graduation robes holding his diploma in Paris" fetchpriority="high" height="1024" src="profile-graduation.jpg" width="768"/></figure>
 <div class="contact-details"><div><strong>Email:</strong> <a href="mailto:sf425@leicester.ac.uk">sf425@leicester.ac.uk</a></div><address><strong>Office:</strong> 1.01, Heron House, ULSB, University of Leicester<br/>266 London Rd, Leicester LE2 1RQ</address></div></section>
 <div aria-label="Biography" class="bio">
 <p>I am a PhD researcher in Economics and Graduate Teaching Assistant at the University of Leicester, under the supervision of <a class="inline-link" href="https://sites.google.com/view/kaustav-das/home?authuser=0" rel="noopener noreferrer" target="_blank">Dr Kaustav Das</a> and <a class="inline-link" href="https://le.ac.uk/people/sergio-currarini" rel="noopener noreferrer" target="_blank">Professor Sergio Currarini</a>. My research interests lie in microeconomic theory, industrial organisation and strategic learning, particularly how firms experiment and make decisions under uncertainty.</p>
