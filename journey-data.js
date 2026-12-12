@@ -1,4 +1,3 @@
-// Public city-level locations; Kashmir is a regional marker. Employment and education do not imply residence.
 window.JOURNEY = [
   {
     "id": "kashmir",
@@ -9,7 +8,7 @@ window.JOURNEY = [
     "types": [
       "Ancestry"
     ],
-    "description": "My family’s ancestral roots lie in Kashmir. The marker represents the region approximately, not a specific ancestral town or address."
+    "description": "Ancestral roots in Kashmir (approximate regional location)."
   },
   {
     "id": "faridabad",
@@ -20,7 +19,7 @@ window.JOURNEY = [
     "types": [
       "Birthplace"
     ],
-    "description": "Faridabad, Haryana, is my birthplace — where my personal story began."
+    "description": "Birthplace, Haryana, India."
   },
   {
     "id": "greater-noida",
@@ -31,7 +30,7 @@ window.JOURNEY = [
     "types": [
       "Education"
     ],
-    "description": "Sharda University — B.A. (Hons) Applied Economics, graduated with distinction (GPA: 8.1/10)."
+    "description": "Sharda University — B.A. (Hons) Applied Economics, Distinction (8.1/10)."
   },
   {
     "id": "gurgaon",
@@ -42,7 +41,7 @@ window.JOURNEY = [
     "types": [
       "Career"
     ],
-    "description": "Category Associate at Group BayPort, working on international category launches and product lifecycle management."
+    "description": "Group BayPort — Category Associate."
   },
   {
     "id": "mumbai",
@@ -54,7 +53,7 @@ window.JOURNEY = [
       "Residence",
       "Career"
     ],
-    "description": "A chapter of life and professional experience in e-commerce, growth strategy and commercial analytics. My CV records roles at Mosaic Wellness, Nyumi, Macmerise, Felisha Cosmetics and Elixir Cosmetics."
+    "description": "Professional experience in e-commerce and growth strategy."
   },
   {
     "id": "paris",
@@ -65,7 +64,7 @@ window.JOURNEY = [
     "types": [
       "Education"
     ],
-    "description": "Université Paris 1 Panthéon-Sorbonne — Master 1 Economics & Finance, focusing on advanced econometrics and mathematical optimisation."
+    "description": "Université Paris 1 Panthéon-Sorbonne — Master 1 Economics & Finance."
   },
   {
     "id": "leicester",
@@ -78,6 +77,6 @@ window.JOURNEY = [
       "Education",
       "Career"
     ],
-    "description": "PhD in Economics and Graduate Teaching Assistant at the University of Leicester, teaching undergraduate seminars in mathematics for economics and finance."
+    "description": "University of Leicester — PhD in Economics and Graduate Teaching Assistant."
   }
 ];

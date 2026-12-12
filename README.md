@@ -1,5 +1,9 @@
-# Sushant Fotedar — personal website v3 (flat upload edition)
+# Sushant Fotedar — personal website v4
 
-Upload every extracted file directly to the root of the existing GitHub Pages repository. Do not upload the ZIP or the containing folder. Commit to main, keeping Pages set to main / (root). All HTML, CSS, JavaScript and profile.jpg are in the same directory. Existing assets/ can remain unused.
+Upload all extracted files directly into the root of the existing GitHub Pages repository, not the ZIP or enclosing folder. Commit to main. Existing unused files can remain. Keep Pages set to main / (root).
 
-To edit styles, open style.css. To add gallery photos, upload them to the root and add entries to gallery-data.js. To modify journey locations, edit journey-data.js. Natural Earth geographic data is public domain. No external runtime dependencies. Review public content and overlapping employment dates before sharing.
+Gallery: 14 photographs, one collection. Web JPEGs and smaller thumbnails have no EXIF metadata; original compositions are retained. To add photos, update gallery-data.js and gallery.html.
+
+Journey: self-contained geographic globe. Natural Earth low-resolution land data (public domain), no country borders, API keys or external runtime dependencies. Approximate city or regional markers; connections show education milestones, not actual trips.
+
+Teaching and professional experience have been simplified. Other pages retain the existing design and content.
